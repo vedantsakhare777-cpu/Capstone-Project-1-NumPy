@@ -2,9 +2,7 @@
 NumPy Matrix Analysis of NHANES 2020 Dataset
 # Capstone Project 1: Working with NumPy Matrices
 
-**Student:** Vedant  
-**Programme:** B.Tech in Data Science and Engineering  
-**Year:** First Year
+**Student:** Vedant Sakhare
 
 ## Project Overview
 
